@@ -1,0 +1,64 @@
+Virus vs. Immunity:
+
+The Basic Idea: Imagine you're a doctor controlling the immune system inside someone's body. 
+Bad viruses are trying to attack the heart (center), 
+and you need to stop them by placing immune cells (your defenders) strategically.
+
+The Game World:
+1. A 3D space with the "heart" glowing in the center
+2. Viruses (blue balls) appear at the edges and try to reach the heart
+3. You can place immune cells (white boxes) anywhere to stop them
+4. Medicine (green tubes) occasionally appears that you can use for power-ups
+
+Key Features:
+1. Central Heart
+Visualization: A large, red sphere using gluSphere at coordinate (0, 0, 0), acting as the target to protect.
+2. Virus Spawning at Edges
+Visualization: Spheres (red, blue, or yellow) appear at random edges of the grid and move towards the heart with a straight-line calculation.
+3. Immune Cell Placement
+Visualization: Clicking the grid floor places a white cube using glutSolidCube at the clicked location, stopped if the player runs out of energy.
+4. Medicine Power-Ups
+Visualization: Green cylinders (gluCylinder) randomly appear on the grid. If clicked, they disappear and give the player a bonus (e.g., energy or health).
+5. Energy/Resource Bar
+Visualization: Show current energy with draw_text (e.g., "Energy: 40") in a corner of the window. Placing immune cells reduces this amount.
+6. Heart Health Bar
+Visualization: Draw a colored rectangle (or number) at the top labeled "Heart Health: 90" or use a horizontal color-changing bar.
+7. Heart Protector 
+Visualization: A moveable character which will protect the heart from the viruses.
+
+8. Limited Placement Zone
+Visualization: Show a faint transparent circle or square boundary (different color) around the heart. Only inside this area can immune cells be placed.
+
+9. Timer Display
+Visualization: Top-center draw_text showing "Time Left: 110".
+10. Score System
+Visualization: On virus destruction, score increases and updates with draw_text, e.g., "Score: 200".
+11. Game Pause
+Visualization: Press 'P' to pause/unpause; when paused, overlay "PAUSED" using draw_text in big letters.
+12. Wave System
+Visualization: Every set time interval, more viruses spawn per second. On new wave, briefly flash "Wave 2" with draw_text.
+13. Fixed Virus Spawn Points
+Visualization: Virus spheres always spawn at a set of fixed positions on the grid edge. You could mark these positions with small colored cubes or spheres.
+14. Upgrade Pickup
+Visualization: Rare purple cylinder. If clicked, temporarily changes immune cubes to a different color (yellow, for example) for a short "upgraded" period (faster effect).
+15. Respawning Medicines
+Visualization: After a medicine (green cylinder) is collected, a new one spawns after a short delay at a new location—always just one on the field at a time. The protector will collect the medicine.
+
+
+
+My works:
+2. Virus Spawning at Edges
+Visualization: Spheres (red, blue, or yellow) appear at random edges of the grid 
+and move towards the heart with a straight-line calculation.
+10. Score System
+Visualization: On virus destruction, score increases and 
+updates with draw_text, e.g., "Score: 200".
+11. Game Pause
+Visualization: Press 'P' to pause/unpause; when paused, 
+overlay "PAUSED" using draw_text in big letters.
+12. Wave System
+Visualization: Every set time interval, more viruses spawn per second. 
+On new wave, briefly flash "Wave 2" with draw_text.
+13. Fixed Virus Spawn Points
+Visualization: Virus spheres always spawn at a set of fixed positions on the grid edge. 
+You could mark these positions with small colored cubes or spheres.
